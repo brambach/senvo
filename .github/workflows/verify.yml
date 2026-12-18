@@ -16,7 +16,9 @@ concurrency:
 jobs:
   native:
     name: Swift tests and Apple builds
-    runs-on: macos-26
+    # Keep interactive simulator checks on Apple silicon. Use a separate pool
+    # for automatic builds and compile all standard architectures there.
+    runs-on: ${{ github.event_name == 'workflow_dispatch' && 'macos-26' || 'macos-26-intel' }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2

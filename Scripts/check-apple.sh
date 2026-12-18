@@ -30,7 +30,7 @@ verify_destination() {
     xcodebuild -project Senvo.xcodeproj -scheme Senvo -configuration Debug \
         -sdk "$sdk" -destination "$destination" -derivedDataPath "$derived/$sdk" \
         -disableAutomaticPackageResolution -skipPackageUpdates \
-        CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= \
+        ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= \
         build
     info="$derived/$sdk/Build/Products/$bundle/Info.plist"
     plutil -lint "$info"
