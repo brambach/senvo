@@ -1,0 +1,45 @@
+name: Bug report
+description: Report a reproducible problem using fictional mail
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Please use synthetic mail. For privacy or security issues, follow SECURITY.md instead."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did it happen?
+      options:
+        - Native Mac
+        - Native iPhone
+        - Browser demo
+        - Shared Swift code
+        - Build or tests
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OS, toolchain or browser version and Senvo commit
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps using sample mail
+      placeholder: "Start with Summer field guide in the Work account…"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: "I've removed all real messages, addresses, credentials and callback URLs."
+          required: true

@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B1F000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A6F000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A5F000000000000000000001;
+			remoteInfo = Senvo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A1F000000000000000000001 /* Senvo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Senvo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1F000000000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1F000000000000000000003 /* Senvo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Senvo.entitlements; sourceTree = "<group>"; };
+		A1F000000000000000000004 /* Senvo.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Senvo.xcconfig; sourceTree = "<group>"; };
+		A1F000000000000000000005 /* Local.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.example.xcconfig; sourceTree = "<group>"; };
+		A1F000000000000000000006 /* SenvoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SenvoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A2F000000000000000000001 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		A2F000000000000000000002 /* SenvoCore */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Sources/SenvoCore;
+			sourceTree = "<group>";
+		};
+		A2F000000000000000000003 /* UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A3F000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A3F000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A4F000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A2F000000000000000000001 /* App */,
+				A2F000000000000000000002 /* SenvoCore */,
+				A2F000000000000000000003 /* UITests */,
+				A4F000000000000000000002 /* Config */,
+				A4F000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A4F000000000000000000002 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A1F000000000000000000002 /* Info.plist */,
+				A1F000000000000000000003 /* Senvo.entitlements */,
+				A1F000000000000000000004 /* Senvo.xcconfig */,
+				A1F000000000000000000005 /* Local.example.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		A4F000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1F000000000000000000001 /* Senvo.app */,
+				A1F000000000000000000006 /* SenvoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A5F000000000000000000001 /* Senvo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9F000000000000000000002 /* Build configuration list for PBXNativeTarget "Senvo" */;
+			buildPhases = (
+				A7F000000000000000000001 /* Sources */,
+				A3F000000000000000000001 /* Frameworks */,
+				A7F000000000000000000002 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (
+				A2F000000000000000000001 /* App */,
+				A2F000000000000000000002 /* SenvoCore */,
+			);
+			name = Senvo;
+			packageProductDependencies = ();
+			productName = Senvo;
+			productReference = A1F000000000000000000001 /* Senvo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A5F000000000000000000002 /* SenvoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9F000000000000000000003 /* Build configuration list for PBXNativeTarget "SenvoUITests" */;
+			buildPhases = (
+				A7F000000000000000000003 /* Sources */,
+				A3F000000000000000000002 /* Frameworks */,
+				A7F000000000000000000004 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (B2F000000000000000000001 /* PBXTargetDependency */,);
+			fileSystemSynchronizedGroups = (A2F000000000000000000003 /* UITests */,);
+			name = SenvoUITests;
+			packageProductDependencies = ();
+			productName = SenvoUITests;
+			productReference = A1F000000000000000000006 /* SenvoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A6F000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A5F000000000000000000001 = {CreatedOnToolsVersion = 26.0; };
+					A5F000000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = A5F000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A9F000000000000000000001 /* Build configuration list for PBXProject "Senvo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = A4F000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A4F000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A5F000000000000000000001 /* Senvo */,
+				A5F000000000000000000002 /* SenvoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A7F000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7F000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A7F000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7F000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B2F000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A5F000000000000000000001 /* Senvo */;
+			targetProxy = B1F000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A8F000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A8F000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		A8F000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1F000000000000000000004 /* Senvo.xcconfig */;
+			buildSettings = {};
+			name = Debug;
+		};
+		A8F000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1F000000000000000000004 /* Senvo.xcconfig */;
+			buildSettings = {};
+			name = Release;
+		};
+		A8F000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.senvo.SenvoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "macosx iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Senvo;
+			};
+			name = Debug;
+		};
+		A8F000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.senvo.SenvoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "macosx iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Senvo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A9F000000000000000000001 /* Build configuration list for PBXProject "Senvo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8F000000000000000000001 /* Debug */,
+				A8F000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A9F000000000000000000002 /* Build configuration list for PBXNativeTarget "Senvo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8F000000000000000000003 /* Debug */,
+				A8F000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A9F000000000000000000003 /* Build configuration list for PBXNativeTarget "SenvoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8F000000000000000000005 /* Debug */,
+				A8F000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A6F000000000000000000001 /* Project object */;
+}

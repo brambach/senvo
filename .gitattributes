@@ -1,0 +1,8 @@
+* text=auto
+*.swift text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.jpg binary
+*.png binary
+*.gif binary
+*.pbxproj linguist-generated=true

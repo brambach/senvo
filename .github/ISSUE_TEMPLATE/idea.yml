@@ -1,0 +1,22 @@
+name: Product idea
+description: Describe a mail task Senvo could handle better
+title: "[Idea] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Use fictional mail and mention whether you use a keyboard, touch or voice.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What would the ideal interaction look like?
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: What data or permissions would this need?
+      description: Describe what should stay local and where the user should confirm an action.

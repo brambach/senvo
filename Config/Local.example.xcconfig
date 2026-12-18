@@ -1,0 +1,7 @@
+// Copy to Config/Local.xcconfig for a privately configured build.
+// Leave these lines commented for the demo. Choose a bundle ID you control.
+// Supply only the public OAuth client ID and matching reversed URL scheme.
+// Do not put secrets, access tokens or refresh tokens here.
+// PRODUCT_BUNDLE_IDENTIFIER = org.example.mySenvo
+// SENVO_GOOGLE_CLIENT_ID = REPLACE_WITH_PUBLIC_CLIENT_ID
+// SENVO_GOOGLE_URL_SCHEME = REPLACE_WITH_REVERSED_CLIENT_ID
