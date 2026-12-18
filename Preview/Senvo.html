@@ -437,11 +437,18 @@ mountain([481,620,656,695,839,883,937,895,800,704,607,560,550],'#284348','#aec2b
 mountain([605,775,790,823,913,961,1002,935,912,883,785,750,640],'#163234','#789690',16,34)
 sky('#ffeece81',1746,340,1250)
 ctx.fillStyle=grad(991,h,'#bccdc7','#839f9e','#345760','#132e34');ctx.fillRect(0,991,w,h-991)
+// Snapshot the mountains once. Reading from the destination canvas on
+// every scan line can trigger hundreds of full-surface copies.
+const ridge=document.createElement('canvas')
+ridge.width=w
+ridge.height=992
+ridge.getContext('2d').drawImage(cv,0,0)
 for(let y=992;y<h;y++){
  let d=y-991,u=Math.floor(990-d*.94+rand()*(3+d*.052))
  ctx.globalAlpha=.85-d/1160
- ctx.drawImage(cv,0,u,w,1,0,y,w,1)
+ ctx.drawImage(ridge,0,u,w,1,0,y,w,1)
 }
+ridge.width=0
 ctx.globalAlpha=1
 for(let i=0;i<20000;i++){
  let y=rand()*608
